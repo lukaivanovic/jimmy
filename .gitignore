@@ -1,0 +1,7 @@
+.DS_Store
+.env
+.env.local
+
+# Local secret files (never commit)
+jimmy/Secrets.xcconfig
+jimmy/Secrets.plist
